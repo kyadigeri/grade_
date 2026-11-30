@@ -5,3 +5,4 @@ total = quantity * price
 print("Fuel type:", fuel)
 print("Quantity:", quantity)
 print("Total cost:", total)
+print("thankyou")
